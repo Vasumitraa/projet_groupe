@@ -113,12 +113,13 @@ body {
     background-color: var(--white-Cream);
 }
 h2 {
+    text-align: center;
     font-family: Georgia, 'Times New Roman', Times, serif;
     color: var(--Royal-green-qilin);
 }
 .lieux {
     display: flex;
-    margin-top: 20px;
+    margin: 20px 0 20px 0;
     gap : 30px;
     justify-content: center;
  
@@ -139,3 +140,30 @@ h2 {
             transform: scale(1.1);
         }
     }
+/*#philosophie {
+    justify-content: space-around;
+    margin: 50px 0 30px;
+}*/
+
+.philosophie-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin: 30px auto;
+    width: 80%;
+}
+
+.image-philosophie img {
+    width: 300px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.texte_philosophie {
+    max-width: 500px;
+    font-style: italic;
+    line-height: 1.8;
+    text-align: left;
+}
