@@ -4,7 +4,7 @@
     justify-content: space-around; /*si pas joli, utiliser "center"*/
  
 }
-.card {
+.card_lieux {
     width: 300px;
     overflow: hidden; /*si l'image dépasse du cadre, la cacher*/
     img {
