@@ -4,6 +4,9 @@
     --Royal-green-qilin:#02332D;
     --red-phoenix:#7F1100;
 }
+* {
+    margin: 0;
+}
 .herobanner {
 
     height: 700px;
