@@ -1,7 +1,118 @@
+:root {
+    --golden-days: #BF9861;
+    --white-Cream:#DACFBD;
+    --Royal-green-qilin:#02332D;
+    --red-phoenix:#7F1100;
+}
+.herobanner {
+
+    height: 700px;
+    background-image: url("./images/herobanner.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    padding-left: 80px;
+
+}
+
+.herocontent {
+
+    
+    margin-left: 300px;
+    max-width: 500px;
+}
+
+.herocontent h1 {
+    font-size: 60px;
+    color: #02332D;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-bottom: 30px;
+}
+
+.herocontent p {
+    font-size: 20px;
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.firstbutton {
+    background-color: #7F1100;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16PX;
+    font-weight: bold;
+
+}
+
+.secondbutton {
+    background-color: #02332D;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16PX;
+    font-weight: bold;
+
+}
+
+
+header{
+    background-color: var(--Royal-green-qilin);
+    padding: 1rem 1.5rem;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .logo {
+        display: flex;
+        align-items: center;
+        gap : 1rem;
+
+        img {
+            width: 80px;
+            transform: scale(1.5);
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 1.5rem;
+            color:#BF9861
+        }
+    }
+
+    nav {
+        ul {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        a {
+            text-decoration: none;
+            color:#BF9861;
+
+            &:hover{
+                color: #7F1100;
+            }
+        }
+    }
+    
+
+}
 .lieux {
     display: flex;
     gap : 30px;
-    justify-content: space-around; /*si pas joli, utiliser "center"*/
+    justify-content: center;
  
 }
 .card_lieux {
