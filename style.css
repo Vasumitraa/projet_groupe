@@ -109,21 +109,33 @@ header{
     
 
 }
+body {
+    background-color: var(--white-Cream);
+}
+h2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: var(--Royal-green-qilin);
+}
 .lieux {
     display: flex;
+    margin-top: 20px;
     gap : 30px;
     justify-content: center;
  
 }
 .card_lieux {
     width: 300px;
+    height: 200px;
     overflow: hidden; /*si l'image dépasse du cadre, la cacher*/
-    img {
+    border-radius: 5px;
+}
+.card_lieux img {
         width: 100%; /*doit prendre 100% des 300px disponibles*/
+        height: 100%;
         display: block;
+        object-fit: cover;
         transition: transform 0.4s ease;
-        img:hover {
+.card_lieux img:hover {
             transform: scale(1.1);
         }
     }
-}
