@@ -1,0 +1,18 @@
+.lieux {
+    display: flex;
+    gap : 30px;
+    justify-content: space-around; /*si pas joli, utiliser "center"*/
+ 
+}
+.card {
+    width: 300px;
+    overflow: hidden; /*si l'image dépasse du cadre, la cacher*/
+    img {
+        width: 100%; /*doit prendre 100% des 300px disponibles*/
+        display: block;
+        transition: transform 0.4s ease;
+        img:hover {
+            transform: scale(1.1);
+        }
+    }
+}
