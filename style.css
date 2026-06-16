@@ -1,0 +1,58 @@
+.herobanner {
+
+    height: 700px;
+    background-image: url("./images/herobanner.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    padding-left: 80px;
+
+}
+
+.herocontent {
+
+    
+    margin-left: 300px;
+    max-width: 500px;
+}
+
+.herocontent h1 {
+    font-size: 60px;
+    color: #02332D;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-bottom: 30px;
+}
+
+.herocontent p {
+    font-size: 20px;
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.firstbutton {
+    background-color: #7F1100;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16PX;
+    font-weight: bold;
+
+}
+
+.secondbutton {
+    background-color: #02332D;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16PX;
+    font-weight: bold;
+
+}
+
