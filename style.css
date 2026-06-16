@@ -56,3 +56,56 @@
 
 }
 
+:root {
+    --golden-days: #BF9861;
+    --white-Cream:#DACFBD;
+    --Royal-green-qilin:#02332D;
+    --red-phoenix:#7F1100;
+}
+
+header{
+    background-color: var(--Royal-green-qilin);
+    padding: 1rem 1.5rem;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .logo {
+        display: flex;
+        align-items: center;
+        gap : 1rem;
+
+        img {
+            width: 80px;
+            transform: scale(1.5);
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 1.5rem;
+            color:#BF9861
+        }
+    }
+
+    nav {
+        ul {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        a {
+            text-decoration: none;
+            color:#BF9861;
+
+            &:hover{
+                color: #7F1100;
+            }
+        }
+    }
+    
+
+}
